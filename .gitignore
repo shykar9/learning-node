@@ -1,0 +1,4 @@
+# Create the file
+echo "node_modules/" > .gitignore
+echo ".DS_Store" >> .gitignore
+echo "*.log" >> .gitignore
